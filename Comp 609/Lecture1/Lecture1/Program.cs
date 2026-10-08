@@ -88,12 +88,14 @@ public class Program
     static void Main(string[] args)
     {
         //ReadString();
-        ProcessNumers();
+        // ProcessNumers();
         // WriteLine(IsPalindrome("Racecar"));
         // WriteLine(IsPalindrome("Racecat"));
         // WriteLine(IsPrime(17));
         // WriteLine(IsPrime(70));
         //WriteLine(IsPrime(7));
+        decimal d = 1;
+        Console.WriteLine(d);
     }
 
 }
