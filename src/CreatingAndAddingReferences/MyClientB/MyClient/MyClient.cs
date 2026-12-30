@@ -5,7 +5,7 @@ namespace MyClient;
  * Reference in the same solution.
  *
  */
-public class Program
+public class MyClient
 {
     static void Main(string[] args)
     {

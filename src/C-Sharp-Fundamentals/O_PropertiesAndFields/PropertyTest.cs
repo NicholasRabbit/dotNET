@@ -1,6 +1,6 @@
 ﻿namespace O_PropertiesAndFields;
 
-public class Program
+public class PropertyTest
 {
     static void Main(string[] args)
     {

@@ -33,6 +33,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "O_PropertiesAndFields", "..
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P_AssembliesAndNamespaces", "..\P_AssembliesAndNamespaces\P_AssembliesAndNamespaces.csproj", "{B79AAE98-AAEA-4574-9192-F068C2830D90}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Q_ObjectsTest", "..\Q_ObjectsAndCollections\Q_ObjectsTest.csproj", "{75A37EE4-BACC-473F-A225-22591F32B235}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "R_CollectionTest", "..\R_CollectionTest\R_CollectionTest.csproj", "{38012DB6-4024-451C-8340-ED1F4794A7DF}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -99,6 +103,14 @@ Global
 		{B79AAE98-AAEA-4574-9192-F068C2830D90}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B79AAE98-AAEA-4574-9192-F068C2830D90}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B79AAE98-AAEA-4574-9192-F068C2830D90}.Release|Any CPU.Build.0 = Release|Any CPU
+		{75A37EE4-BACC-473F-A225-22591F32B235}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75A37EE4-BACC-473F-A225-22591F32B235}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75A37EE4-BACC-473F-A225-22591F32B235}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75A37EE4-BACC-473F-A225-22591F32B235}.Release|Any CPU.Build.0 = Release|Any CPU
+		{38012DB6-4024-451C-8340-ED1F4794A7DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{38012DB6-4024-451C-8340-ED1F4794A7DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{38012DB6-4024-451C-8340-ED1F4794A7DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{38012DB6-4024-451C-8340-ED1F4794A7DF}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

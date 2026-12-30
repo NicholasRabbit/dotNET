@@ -8,6 +8,18 @@
 
 A solution is a container where many projects reside. A project normally is compile to one output such as `exe` or `dll`. Do note that solution is not like the parent project in Maven even though they are higher in the hierarchy of projects. The reason is in # projects don't depend on a solution but on each other if necessary. 
 
+#### Modifiers 
+
+[Access modifiers in C#](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/access-modifiers)
+
+| Caller's location                      | `public` | `protected internal` | `protected` | `internal` | `private protected` | `private` |
+| -------------------------------------- | :------: | :------------------: | :---------: | :--------: | :-----------------: | :-------: |
+| Within the class                       |    ✔️️     |          ✔️           |      ✔️      |     ✔️      |          ✔️          |     ✔️     |
+| Derived class (same assembly)          |    ✔️     |          ✔️           |      ✔️      |     ✔️      |          ✔️          |     ❌     |
+| Non-derived class (same assembly)      |    ✔️     |          ✔️           |      ❌      |     ✔️      |          ❌          |     ❌     |
+| Derived class (different assembly)     |    ✔️     |          ✔️           |      ✔️      |     ❌      |          ❌          |     ❌     |
+| Non-derived class (different assembly) |    ✔️     |          ❌           |      ❌      |     ❌      |          ❌          |     ❌     |
+
 ### 2. C\# and .NET
 
 What is .NET?
@@ -67,11 +79,12 @@ It helps programmers to reduce the `NullReferenceException`. If it is `string na
 
 #### 1) `foreach` 
 
+The `foreach` in C# is different from that in Java. It is exactly `foreach` in the code instead of `for`. 
+It is "for (int num : arr)" in the latter. 
+
 ```c#
- // The foreach in C# is different from that in Java.
- // It is "for (int num : arr)" in the latter. 
  // Note that the "i" is an element in the arr, not an index.
- foreach (int i in arr)
+ foreach (int i in arr)		// It is "foreach". 
  {
      // A bug: at the last loop, "i" is 5, therefore, arr[5] is out of the bound.
      Console.WriteLine("foreach: {0}", arr[i]);    
@@ -124,6 +137,31 @@ It is the same with that in java, a static method can be called within an instan
 ### 9. Property
 
 [Property](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties) is a mixture of field and method in C#, which is not a member in Java. 
+
+As can be seen, the structure of a property in C# class is as same as that of a constructor except that the name is not the name of class but a "Field". 
+
+```C#
+class Person
+{
+    public string? FirstName;   // It is a "Field".
+
+    public string? MiddleName { get; set; }     // It is a "Property" of this instance.
+
+    public string? LastName  // It is a property, too.
+    {
+        get
+        {
+            return "Tom";
+        }
+    }
+
+    public int Age		// A property. 
+    {
+        get; set;
+    }
+```
+
+
 
 ### 10. Debug and Release
 
@@ -190,3 +228,9 @@ Right click "Dependencies" and select "Add Project Reference". Find `MyCodeLibra
 <img src="note-images/1797374639217.png" alt="1797374639217" style="zoom:50%;" />
 
 Actually, we can use program like `Scrape.cs` in `MyCodeLibrary` directly without importing it as above since the dependency will be imported automatically in the same solution. 
+
+### 12. Object
+
+### 13. Collection 
+
+1) Note that `IList` is the superclass of `List` in C#, which is not as same as the `List` in Java. 
